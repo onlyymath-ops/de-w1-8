@@ -1,0 +1,9 @@
+generator: qrup 24, cem 28512728.25, vaxt 4.38s, yaddas 11MB
+generator: qrup 24, cem 28512728.25, vaxt 3.33s, yaddas 11MB
+generator: qrup 24, cem 28512728.25, vaxt 2.26s, yaddas 11MB
+pandas: qrup 24, cem 28512728.25, vaxt 1.02s, yaddas 156MB
+pandas: qrup 24, cem 28512728.25, vaxt 0.90s, yaddas 156MB
+pandas: qrup 24, cem 28512728.25, vaxt 1.04s, yaddas 156MB
+duckdb: qrup 24, cem 28512728.25, vaxt 0.47s, yaddas 112MB
+duckdb: qrup 24, cem 28512728.25, vaxt 0.39s, yaddas 113MB
+duckdb: qrup 24, cem 28512728.25, vaxt 0.42s, yaddas 113MB
