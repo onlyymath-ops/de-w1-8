@@ -1,0 +1,3 @@
+JSONL: 76.71 MB, yazma 3.48s, oxuma 4.03s, amount 3.74s
+snappy: 6.66 MB, yazma 0.23s, oxuma 0.08s, amount 0.00s
+zstd: 4.12 MB, yazma 0.20s, oxuma 0.09s, amount 0.01s
