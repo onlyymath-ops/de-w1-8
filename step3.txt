@@ -1,0 +1,27 @@
+('elektronika', 'Bakı, Nərimanov') 1179934.39
+('elektronika', 'Gəncə') 1186650.06
+('elektronika', 'Sumqayıt') 1185987.0
+('elektronika', 'Şəki') 1193865.35
+('idman', 'Bakı, Nərimanov') 1192654.41
+('idman', 'Gəncə') 1200507.21
+('idman', 'Sumqayıt') 1180111.5
+('idman', 'Şəki') 1179443.7
+('kitab', 'Bakı, Nərimanov') 1177963.48
+('kitab', 'Gəncə') 1186620.47
+('kitab', 'Sumqayıt') 1189406.13
+('kitab', 'Şəki') 1192503.81
+('kosmetika', 'Bakı, Nərimanov') 1179576.7
+('kosmetika', 'Gəncə') 1199298.98
+('kosmetika', 'Sumqayıt') 1183177.49
+('kosmetika', 'Şəki') 1194131.04
+('mebel', 'Bakı, Nərimanov') 1181899.4
+('mebel', 'Gəncə') 1196424.5
+('mebel', 'Sumqayıt') 1187737.53
+('mebel', 'Şəki') 1193692.68
+('ərzaq', 'Bakı, Nərimanov') 1179679.78
+('ərzaq', 'Gəncə') 1182252.34
+('ərzaq', 'Sumqayıt') 1202870.24
+('ərzaq', 'Şəki') 1186340.06
+Vergullu setir: 2631
+Cemi: 28512728.25
+Vaxt: 8.71 s, yaddas: 0.19 MB
